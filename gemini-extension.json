@@ -1,0 +1,11 @@
+{
+  "name": "kollguard",
+  "version": "1.0.0",
+  "description": "Read-only KollGuard security and compliance posture, findings, scans, issues, and tickets via remote MCP.",
+  "mcpServers": {
+    "kollguard": {
+      "httpUrl": "https://api.kollguard.com/v1/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
